@@ -1,0 +1,116 @@
+.production-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 24px;
+  }
+  
+  .production-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  
+  .production-card {
+    background: var(--bg-primary);
+    border-radius: var(--border-radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-speed);
+  }
+  
+  .production-card:hover {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .production-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+  }
+  
+  .production-header h3 {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+  }
+  
+  .cookie-name {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  
+  .production-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  
+  .production-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+  
+  .detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .detail-item.full-width {
+    grid-column: 1 / -1;
+  }
+  
+  .detail-item span:first-child {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+  }
+  
+  .detail-item strong {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+  }
+  
+  .detail-item p {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    margin-top: 4px;
+  }
+  
+  .production-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 2px solid var(--border-color);
+  }
+  
+  .production-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  @media (max-width: 768px) {
+    .production-details {
+      grid-template-columns: 1fr;
+    }
+  
+    .production-actions {
+      flex-direction: column;
+    }
+  
+    .production-actions select,
+    .production-actions button {
+      width: 100%;
+    }
+  }

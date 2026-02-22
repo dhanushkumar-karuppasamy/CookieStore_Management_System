@@ -1,0 +1,142 @@
+.inventory-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 24px;
+  }
+  
+  .alert-section {
+    margin-bottom: 32px;
+  }
+  
+  .alert {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .alert-warning {
+    background: #fff3cd;
+    color: #856404;
+    border-left: 4px solid var(--warning-color);
+  }
+  
+  .alert h3 {
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+  }
+  
+  .alert p {
+    font-size: 0.95rem;
+  }
+  
+  .inventory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  
+  .inventory-card {
+    background: var(--bg-primary);
+    border-radius: var(--border-radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-speed);
+    position: relative;
+    border: 2px solid transparent;
+  }
+  
+  .inventory-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+  }
+  
+  .inventory-card.low-stock {
+    border-color: var(--warning-color);
+    background: linear-gradient(to bottom, #fff3cd20, var(--bg-primary));
+  }
+  
+  .low-stock-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--warning-color);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .inventory-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+  }
+  
+  .inventory-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .detail-row span:first-child {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+  }
+  
+  .detail-row strong {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+  }
+  
+  .inventory-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .inventory-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .restock-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .current-stock,
+  .new-stock {
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-radius: var(--border-radius-md);
+    margin-bottom: 20px;
+  }
+  
+  .current-stock p,
+  .new-stock p {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+  }
+  
+  @media (max-width: 768px) {
+    .inventory-grid {
+      grid-template-columns: 1fr;
+    }
+  }

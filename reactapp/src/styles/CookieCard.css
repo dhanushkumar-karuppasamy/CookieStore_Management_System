@@ -1,0 +1,145 @@
+.cookie-card {
+    background: var(--bg-primary);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-speed);
+    position: relative;
+  }
+  
+  .cookie-card-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+  }
+  
+  .cookie-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-speed);
+  }
+  
+  .cookie-card:hover .cookie-card-image img {
+    transform: scale(1.1);
+  }
+  
+  .out-of-stock-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--danger-color);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    z-index: 1;
+  }
+  
+  .cookie-card-content {
+    padding: 20px;
+  }
+  
+  .cookie-card-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+  }
+  
+  .cookie-flavor {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: block;
+  }
+  
+  .cookie-description {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+  
+  .cookie-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+  }
+  
+  .cookie-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+  }
+  
+  .cookie-quantity {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+  }
+  
+  .cookie-card-actions {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .btn-cart {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+  }
+  
+  .btn-cart:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+  }
+  
+  .edit-actions {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .btn-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all var(--transition-speed);
+  }
+  
+  .btn-edit {
+    background: var(--info-color);
+    color: white;
+  }
+  
+  .btn-edit:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+  }
+  
+  .btn-delete {
+    background: var(--danger-color);
+    color: white;
+  }
+  
+  .btn-delete:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+  }
